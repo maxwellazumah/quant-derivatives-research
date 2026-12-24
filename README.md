@@ -18,6 +18,14 @@ pytest -q
 python scripts/run_all.py
 ```
 
+Build the Cboe VIX term-structure workbook (downloads public Cboe histories):
+
+```powershell
+python build_vix_terminal.py
+```
+
+This writes `data/vix_futures.parquet` and `VIX_Quant_Terminal.xlsx`.
+
 Open the notebooks after installing requirements:
 
 ```powershell
@@ -32,6 +40,7 @@ src/
   options_pipeline/   Pricing, Greeks, IV features, walk-forward validation.
   market_making/      Discrete-time quoting and inventory-risk simulator.
   hedging_pressure/   GEX/vanna/charm-style public-data pressure proxies.
+build_vix_terminal.py Downloads Cboe VIX futures/cash and writes the Quant Excel terminal.
 notebooks/            Reproducible project demos that import package code.
 tests/                Unit tests for data, pricing, validation, simulator, proxies.
 reports/              Ten build-pass reviews and generated sample metrics.
