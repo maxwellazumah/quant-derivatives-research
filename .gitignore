@@ -19,6 +19,8 @@ __pycache__/
 artifacts/
 data/raw/
 data/cache/
+data/vix_futures.parquet
+VIX_Quant_Terminal.xlsx
 reports/generated/
 *.log
 
